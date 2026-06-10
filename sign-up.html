@@ -1,0 +1,57 @@
+<!-- Сторінка реєстрації -->
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GymCon-Sing up</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="global.css">
+    <link rel="icon" type="image/png" href="assets\icon\favicon_io\favicon-32x32.png">
+</head>
+
+<body class="page-auth">
+
+    <header class="page-logo">
+        <img src="assets\img\dumbb1.png" alt="GymCon Logo" class="page-logo__img">
+        <span class="page-logo__text">GYMCON</span>
+    </header>
+
+        <main class="auth-panel">
+        <h1 class="auth-title">Create your account</h1>
+        <form id="sign-up-form" class="auth-form" action="profile.html" method="get">
+            <div class="form-group">
+                <input type="text" placeholder="Full name" required>
+            </div>
+            <div class="form-group">
+                <input type="email" placeholder="Email address" required>
+            </div>
+            <div class="form-row">
+                <div class="form-group">
+                    <input type="password" placeholder="Password" required>
+                </div>
+                <div class="form-group">
+                    <input type="password" placeholder="Confirm password" required>
+                </div>
+            </div>
+            <button type="submit" class="btn--full">
+                Create account
+                <img src="assets/icon/material-symbols-light-arrow-back-rounded.svg" alt="">
+            </button>
+        </form>
+        <p class="auth-footer">
+            Already have an account? <a href="sign-in.html">Sing In</a>
+        </p>
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

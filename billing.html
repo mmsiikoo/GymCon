@@ -1,0 +1,178 @@
+<!-- Сторінка оплати -->
+<!-- Сторінка статусу заповненості спортзалу -->
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GymCon-Billing</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="global.css">
+    <link rel="icon" type="image/png" href="assets\icon\favicon_io\favicon-32x32.png">
+</head>
+
+<body class="page-billing">
+
+
+    <header class="billing-top-bar">
+        <button type="button" class="btn-back" onclick="window.history.back()" aria-label="Go back">
+            <img src="assets\icon\button_out.png" alt="Back">
+        </button>
+        <div class="billing-logo">
+            <img src="assets\img\dumbb1.png" alt="GymCon Logo">
+            <span>GYMCON</span>
+        </div>
+    </header>
+
+
+    <main class="billing-container">
+
+        <!-- бронювання -->
+        <section class="billing-booking">
+            <h1 class="billing-title">Booking subscription</h1>
+
+            <!-- Картка тренера -->
+            <div class="billing-trainer">
+                <div class="billing-trainer__avatar">
+                    <img src="assets/img/user_photo.png" alt="John Smith">
+                </div>
+                <div class="billing-trainer__info">
+                    <h2>John Smith</h2>
+                    <p><span class="price-val">40 $</span>/session</p>
+                </div>
+            </div>
+
+            <div class="billing-datetime-wrapper">
+                <!-- календар -->
+                <div class="billing-calendar">
+                    <div class="calendar-header">
+                        <h3>March 2026</h3>
+                        <div class="calendar-nav">
+                            <button type="button"><svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor"
+                                    stroke-width="2" fill="none">
+                                    <path d="M15 18l-6-6 6-6" />
+                                </svg></button>
+                            <button type="button"><svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor"
+                                    stroke-width="2" fill="none">
+                                    <path d="M9 18l6-6-6-6" />
+                                </svg></button>
+                        </div>
+                    </div>
+                    <div class="calendar-grid">
+                        <span class="cal-day-name">Mon</span><span class="cal-day-name">Tue</span><span
+                            class="cal-day-name">Wed</span><span class="cal-day-name">Thu</span><span
+                            class="cal-day-name">Fri</span><span class="cal-day-name">Sat</span><span
+                            class="cal-day-name">Sun</span>
+
+                        <!-- дати (Grid зробить сітку автоматично) -->
+                        <button type="button" class="cal-date" disabled>23</button><button type="button"
+                            class="cal-date" disabled>24</button><button type="button" class="cal-date"
+                            disabled>25</button><button type="button" class="cal-date" disabled>26</button><button
+                            type="button" class="cal-date" disabled>27</button><button type="button" class="cal-date"
+                            disabled>28</button><button type="button" class="cal-date" disabled>1</button>
+                        <button type="button" class="cal-date">2</button><button type="button"
+                            class="cal-date">3</button><button type="button" class="cal-date">4</button><button
+                            type="button" class="cal-date active">5</button><button type="button"
+                            class="cal-date">6</button><button type="button" class="cal-date">7</button><button
+                            type="button" class="cal-date disabled">8</button>
+                        <button type="button" class="cal-date">9</button><button type="button"
+                            class="cal-date active">10</button><button type="button" class="cal-date">11</button><button
+                            type="button" class="cal-date active">12</button><button type="button"
+                            class="cal-date">13</button><button type="button" class="cal-date">14</button><button
+                            type="button" class="cal-date disabled">15</button>
+                        <button type="button" class="cal-date">16</button><button type="button"
+                            class="cal-date">17</button><button type="button" class="cal-date">18</button><button
+                            type="button" class="cal-date">19</button><button type="button"
+                            class="cal-date active">20</button><button type="button" class="cal-date">21</button><button
+                            type="button" class="cal-date disabled">22</button>
+                        <button type="button" class="cal-date">23</button><button type="button"
+                            class="cal-date">24</button><button type="button" class="cal-date active">25</button><button
+                            type="button" class="cal-date">26</button><button type="button"
+                            class="cal-date">27</button><button type="button" class="cal-date">28</button><button
+                            type="button" class="cal-date disabled">29</button>
+                        <button type="button" class="cal-date">30</button><button type="button"
+                            class="cal-date">31</button>
+                    </div>
+                </div>
+
+                <!-- вибір часу та тривалості -->
+                <div class="billing-options">
+                    <div class="options-group">
+                        <h3>Time intervals</h3>
+                        <button type="button" class="option-pill">10:00 AM</button>
+                        <button type="button" class="option-pill">11:30 AM</button>
+                        <button type="button" class="option-pill">04:00 PM</button>
+                        <button type="button" class="option-pill">05:30 PM</button>
+                    </div>
+                    <div class="options-group">
+                        <h3>Duration</h3>
+                        <button type="button" class="option-pill">30 min</button>
+                        <button type="button" class="option-pill">40 min</button>
+                        <button type="button" class="option-pill">50 min</button>
+                        <button type="button" class="option-pill">60 min</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- оплата -->
+        <aside class="billing-checkout">
+
+            <div class="checkout-summary">
+                <h2>Booking summary</h2>
+                <div class="summary-row">
+                    <span>Workout with John Smith</span>
+                    <span>+42 $</span>
+                </div>
+                <hr class="summary-line">
+                <div class="summary-row summary-total">
+                    <span>Total</span>
+                    <span>42 $</span>
+                </div>
+            </div>
+
+            <div class="checkout-methods">
+                <h2>Payment method</h2>
+                <div class="methods-row">
+
+                    <button type="button" class="method-btn">
+                        <img src="assets/icon/apple.svg" alt="Apple Pay" class="pay-icon-img">
+                        <span class="pay-text">Pay</span>
+                    </button>
+
+                    <button type="button" class="method-btn">
+                        <img src="assets/icon/google.svg" alt="Google Pay" class="pay-icon-img">
+                        <span class="pay-text google-pay-text">Pay</span>
+                    </button>
+
+                </div>
+            </div>
+            
+            <div class="checkout-form-wrapper">
+                <h2>Credit card</h2>
+                <form class="checkout-form" onsubmit="event.preventDefault();">
+                    <input type="text" placeholder="Card number" class="form-input">
+                    <div class="form-row-2">
+                        <input type="text" placeholder="Expiration date" class="form-input">
+                        <input type="password" placeholder="CVV" class="form-input">
+                    </div>
+                    <input type="text" placeholder="Cardholder name" class="form-input">
+                </form>
+            </div>
+
+            <button type="button" class="btn-pay-now" id="btn-submit-payment">Pay now</button>
+        </aside>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

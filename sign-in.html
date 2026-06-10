@@ -1,0 +1,51 @@
+<!-- Сторінка входу -->
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GymCon-Sign in</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="global.css">
+    <link rel="icon" type="image/png" href="assets\icon\favicon_io\favicon-32x32.png">
+</head>
+
+<body class="page-auth">
+
+        <header class="page-logo">
+            <img src="assets\img\dumbb1.png" alt="Gymcon Logo" class="page-logo__img">
+            <span class="page-logo__text">GYMCON</span>
+        </header>
+
+        <main class="auth-panel">
+        <h1 class="auth-title">Welcome back!</h1>
+        <form id="sign-in-form" class="auth-form" action="profile.html" method="get">
+            <div class="form-group">
+                <label for="email">Email address</label>
+                <input type="email" id="email" placeholder="Email address" required>
+            </div>
+            <div class="form-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" placeholder="Password" required>
+            </div>
+            <button type="submit" class="btn--full">
+                Sign In
+                <img src="assets/icon/material-symbols-light-arrow-back-rounded.svg" alt="">
+            </button>
+        </form>
+        <p class="auth-footer">
+            Don’t have an account? <a href="sign-up.html">Sing Up</a>
+        </p>
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

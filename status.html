@@ -1,0 +1,150 @@
+<!-- Сторінка статусу заповненості спортзалу -->
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GymCon-Status</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="global.css">
+    <link rel="icon" type="image/png" href="assets\icon\favicon_io\favicon-32x32.png">
+</head>
+
+<body class="page-status">
+
+    <div class="container container--status">
+        <header class="header">
+            <aside>
+                <div class="header__logo">
+                    <img src="assets\img\dumbb1.png" alt="GymCon Logo" class="header__logo-img" />
+                    <span class="header__logo-text">GYMCON</span>
+                </div>
+            </aside>
+
+            <nav class="header__nav nav">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="index.html" class="nav__link">Home</a></li>
+                    <li class="nav__item"><a href="status.html" class="nav__link nav__link--active">Status</a></li>
+                    <li class="nav__item"><a href="membership.html" class="nav__link">Membership</a></li>
+                    <li class="nav__item"><a href="profile.html" class="nav__link">Profile</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main class="dashboard">
+
+            <section class="dashboard__left occupancy">
+                <h1 class="occupancy__title">Gym occupancy</h1>
+
+                <div class="occupancy__chart-wrapper">
+                    <svg class="occupancy__ring" viewBox="0 0 36 36">
+                        <path class="occupancy__ring-bg"
+                            d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                        <path class="occupancy__ring-fill" id="occupancy-fill" stroke-dasharray="45, 100"
+                            d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                    </svg>
+
+                    <div class="occupancy__info">
+                        <div class="occupancy__percent" id="occupancy-percent">45%</div>
+                        <div class="occupancy__status">BUSY</div>
+                        <div class="occupancy__people" id="occupancy-people">42 people</div>
+                        <div class="occupancy__desc">passed through<br>the turnstile in<br>total</div>
+                    </div>
+                </div>
+
+                <div class="location-badge">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M12 2C8.13 2 5 5.13 5 9C5 14.25 12 22 12 22C12 22 19 14.25 19 9C19 5.13 15.87 2 12 2ZM12 11.5C10.62 11.5 9.5 10.38 9.5 9C9.5 7.62 10.62 6.5 12 6.5C13.38 6.5 14.5 7.62 14.5 9C14.5 10.38 13.38 11.5 12 11.5Z"
+                            fill="#EB6C1D" />
+                    </svg>
+                    <span>Kyiv, Gymcon Center (1 Khreshchatyk St.)</span>
+                </div>
+                <p class="check-in-text">You are checked-in here</p>
+            </section>
+
+            <aside class="dashboard__right insights">
+
+                <div class="card forecast">
+                    <div class="card__header">
+                        <h2 class="card__title">Today's forecast</h2>
+                        <div class="forecast__legend">
+                            <span>Peak hours</span>
+                            <div class="forecast__legend-color"></div>
+                        </div>
+                    </div>
+
+                    <div class="forecast__chart">
+                        <div class="forecast__y-axis">
+                            <span>120</span>
+                            <span>90</span>
+                            <span>60</span>
+                            <span>30</span>
+                            <span>0</span>
+                        </div>
+                        <div class="forecast__bars">
+                            <div class="forecast__bar-wrapper">
+                                <div class="forecast__bar" style="height: 25%;"></div><span
+                                    class="forecast__label">8AM</span>
+                            </div>
+                            <div class="forecast__bar-wrapper">
+                                <div class="forecast__bar" style="height: 40%;"></div><span
+                                    class="forecast__label">10AM</span>
+                            </div>
+                            <div class="forecast__bar-wrapper">
+                                <div class="forecast__bar" style="height: 60%;"></div><span
+                                    class="forecast__label">12PM</span>
+                            </div>
+                            <div class="forecast__bar-wrapper">
+                                <div class="forecast__bar" style="height: 55%;"></div><span
+                                    class="forecast__label">14PM</span>
+                            </div>
+                            <div class="forecast__bar-wrapper">
+                                <div class="forecast__bar" style="height: 65%;"></div><span
+                                    class="forecast__label">16PM</span>
+                            </div>
+                            <div class="forecast__bar-wrapper">
+                                <div class="forecast__bar forecast__bar--peak" style="height: 90%;"></div><span
+                                    class="forecast__label">18PM</span>
+                            </div>
+                            <div class="forecast__bar-wrapper">
+                                <div class="forecast__bar" style="height: 50%;"></div><span
+                                    class="forecast__label">20PM</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card best-time">
+                    <h2 class="card__title">Best time to visit</h2>
+                    <ul class="best-time__list">
+                        <li class="best-time__item">
+                            <img src="assets\icon\green_circle.svg" alt="Low occupancy" class="best-time__icon">
+                            <span class="best-time__text">Next 2 hour: low occupancy</span>
+                        </li>
+                        <li class="best-time__item">
+                            <img src="assets\icon\orange_circle.svg" alt="Medium occupancy" class="best-time__icon">
+                            <span class="best-time__text">Next 4 hour: medium occupancy</span>
+                        </li>
+                        <li class="best-time__item">
+                            <img src="assets\icon\red_circle.svg" alt="High occupancy" class="best-time__icon">
+                            <span class="best-time__text">Next 6 hour: high occupancy</span>
+                        </li>
+                    </ul>
+                </div>
+            </aside>
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

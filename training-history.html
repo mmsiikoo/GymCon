@@ -1,0 +1,188 @@
+<!-- Сторінка історії тренувань -->
+ <!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GymCon-Training history</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+    <link rel="stylesheet" href="global.css">
+    <link rel="icon" type="image/png" href="assets\icon\favicon_io\favicon-32x32.png">
+</head>
+<body class="page-training-history">
+
+    <div class="profile-layout">
+        <aside class="sidebar">
+            <div class="sidebar__logo">
+                <img src="assets/img/dumbb1.png" alt="GymCon Logo" class="sidebar__logo-img" />
+                <span class="sidebar__logo-text">GYMCON</span>
+            </div>
+            
+            <nav class="sidebar__nav">
+                <ul class="sidebar__menu">
+                    <li class="sidebar__item">
+                        <a href="index.html" class="sidebar__link">
+                            <img src="assets/icon/home.svg" alt="" class="sidebar__icon"> Home
+                        </a>
+                    </li>
+                    <li class="sidebar__item">
+                        <a href="my-schedule.html" class="sidebar__link">
+                            <img src="assets/icon/shed.svg" alt="" class="sidebar__icon"> My schedule
+                        </a>
+                    </li>
+                    <li class="sidebar__item">
+                        <a href="trainers.html" class="sidebar__link">
+                            <img src="assets/icon/users_trainers.svg" alt="" class="sidebar__icon"> Trainers
+                        </a>
+                    </li>
+                    <li class="sidebar__item">
+                        <a href="billing.html" class="sidebar__link">
+                            <img src="assets/icon/billing.svg" alt="" class="sidebar__icon"> Billing
+                        </a>
+                    </li>
+                    <li class="sidebar__item">
+                        <a href="setting.html" class="sidebar__link">
+                            <img src="assets/icon/setting.svg" alt="" class="sidebar__icon"> Setting
+                        </a>
+                    </li>
+                    <li class="sidebar__item sidebar__item--logout">
+                        <a href="logout.html" class="sidebar__link">
+                            <img src="assets/icon/logout.svg" alt="" class="sidebar__icon"> Logout
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </aside>
+
+        <main class="profile-main">
+            <div class="history-wrapper">
+                
+                <button type="button" class="btn-back-circle" onclick="window.history.back()" aria-label="Go back">
+                    <img src="assets/icon/arrow.svg" alt="Back">
+                </button>
+
+                <h1 class="history-title">Training history</h1>
+
+                <div class="history-month-group">
+                    <h2 class="history-month-title">March 2026</h2>
+                    
+                    <div class="history-list">
+                        
+                        <!-- картка 1 (Активна, потребує відгуку) -->
+                        <article class="history-card history-card--active">
+                            <h3 class="history-card__date">14 March 2026, 10:00 AM</h3>
+                            <div class="history-card__body">
+                                
+                                <div class="history-card__details">
+                                    <div class="history-card__avatar">
+                                        <img src="assets/img/user_photo.png" alt="Trainer">
+                                    </div>
+                                    <div class="history-card__info">
+                                        <p><span class="label">Trainer:</span> <span class="value">John Smith</span></p>
+                                        <p><span class="label">Workout:</span> <span class="value">Muscle gain</span></p>
+                                        <p><span class="label">Duration:</span> <span class="value">60 min</span></p>
+                                    </div>
+                                </div>
+
+                                <div class="sub-card__divider"></div>
+
+                                <div class="history-card__actions">
+                                    <div class="history-badge">Completed</div>
+                                    <button type="button" class="btn-leave-review btn-review-action">Leave a review</button>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- картка 2 (Відгук вже залишено -->
+                        <article class="history-card">
+                            <h3 class="history-card__date">10 March 2026, 11:30 AM</h3>
+                            <div class="history-card__body">
+                                
+                                <div class="history-card__details">
+                                    <div class="history-card__avatar">
+                                        <img src="assets/img/user_photo.png" alt="Trainer">
+                                    </div>
+                                    <div class="history-card__info">
+                                        <p><span class="label">Trainer:</span> <span class="value">John Smith</span></p>
+                                        <p><span class="label">Workout:</span> <span class="value">Muscle gain</span></p>
+                                        <p><span class="label">Duration:</span> <span class="value">60 min</span></p>
+                                    </div>
+                                </div>
+
+                                <div class="sub-card__divider"></div>
+
+                                <div class="history-card__actions">
+                                    <div class="history-badge">Completed</div>
+                                    <button type="button" class="btn-your-review">Your review</button>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- картка 3 (Потребує відгуку) -->
+                        <article class="history-card">
+                            <h3 class="history-card__date">06 March 2026, 02:30 PM</h3>
+                            <div class="history-card__body">
+                                
+                                <div class="history-card__details">
+                                    <div class="history-card__avatar">
+                                        <img src="assets/img/user_photo.png" alt="Trainer">
+                                    </div>
+                                    <div class="history-card__info">
+                                        <p><span class="label">Trainer:</span> <span class="value">John Smith</span></p>
+                                        <p><span class="label">Workout:</span> <span class="value">Muscle gain</span></p>
+                                        <p><span class="label">Duration:</span> <span class="value">60 min</span></p>
+                                    </div>
+                                </div>
+
+                                <div class="sub-card__divider"></div>
+
+                                <div class="history-card__actions">
+                                    <div class="history-badge">Completed</div>
+                                    <button type="button" class="btn-leave-review btn-review-action">Leave a review</button>
+                                </div>
+                            </div>
+                        </article>
+
+                    </div>
+                </div>
+
+            </div>
+        </main>
+    </div>
+
+    <!-- Модальне вікно (Поп-ап) для відгуку -->
+    <div class="modal-overlay hidden" id="modal-review">
+        <div class="review-popup">
+            <h2 class="review-popup__title">Add your review</h2>
+            
+            <div class="review-stars" id="star-rating">
+                <!-- SVG Зірочки (5 штук) -->
+                <svg class="star-icon" data-value="1" viewBox="0 0 24 24" stroke="var(--color-orange)" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                <svg class="star-icon" data-value="2" viewBox="0 0 24 24" stroke="var(--color-orange)" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                <svg class="star-icon" data-value="3" viewBox="0 0 24 24" stroke="var(--color-orange)" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                <svg class="star-icon" data-value="4" viewBox="0 0 24 24" stroke="var(--color-orange)" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                <svg class="star-icon" data-value="5" viewBox="0 0 24 24" stroke="var(--color-orange)" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+            </div>
+
+            <form class="review-form" onsubmit="event.preventDefault();">
+                <label for="review-comment">Your comment</label>
+                <textarea id="review-comment" rows="4"></textarea>
+                <button type="submit" class="btn-post-review" id="btn-submit-review">Post</button>
+            </form>
+        </div>
+
+
+
+
+    </div>
+
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>

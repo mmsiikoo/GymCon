@@ -1,0 +1,139 @@
+<!-- Сторінка списку абонементів -->
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GymCon-Membership</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="global.css">
+    <link rel="icon" type="image/png" href="assets\icon\favicon_io\favicon-32x32.png">
+</head>
+
+<body class="page-membership">
+
+    <div class="container">
+        <header class="header">
+            <aside>
+                <div class="header__logo">
+                    <img src="assets\img\dumbb1.png" alt="GymCon Logo" class="header__logo-img" />
+                    <span class="header__logo-text">GYMCON</span>
+                </div>
+            </aside>
+
+            <nav class="header__nav nav">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="index.html" class="nav__link">Home</a></li>
+                    <li class="nav__item"><a href="status.html" class="nav__link">Status</a></li>
+                    <li class="nav__item"><a href="membership.html" class="nav__link nav__link--active">Membership</a>
+                    </li>
+                    <li class="nav__item"><a href="profile.html" class="nav__link">Profile</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main class="membership">
+            <div class="membership__toolbar">
+                <h1 class="membership__title">Subscription</h1>
+
+                <div class="membership__filters">
+                    <div class="filter-box filter-box--search">
+                        <input type="text" placeholder="Search" class="filter-box__input">
+                    </div>
+
+                    <div class="custom-dropdown" id="dropdown-goal">
+                        <button class="custom-dropdown__toggle">
+                            <span class="custom-dropdown__selected">Goal</span>
+                            <svg class="custom-dropdown__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </button>
+                        <ul class="custom-dropdown__menu">
+                            <li class="custom-dropdown__item">Lose Weight</li>
+                            <li class="custom-dropdown__item">Build Muscle</li>
+                            <li class="custom-dropdown__item">Improve Flexibility</li>
+                            <li class="custom-dropdown__item">Boost Endurance</li>
+                            <li class="custom-dropdown__item">Rehabilitation & Recovery</li>
+                        </ul>
+                    </div>
+
+                    <div class="custom-dropdown" id="dropdown-type">
+                        <button class="custom-dropdown__toggle">
+                            <span class="custom-dropdown__selected">Type</span>
+                            <svg class="custom-dropdown__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </button>
+                        <ul class="custom-dropdown__menu">
+                            <li class="custom-dropdown__item">Basic</li>
+                            <li class="custom-dropdown__item">Pro</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="membership__list">
+
+                <article class="plan-card">
+                    <div class="plan-card__left">
+                        <h2 class="plan-card__name">Muscle gain Pro with John Smith</h2>
+                        <div class="plan-card__details">
+                            <div class="plan-card__avatar">
+                                <img src="assets/img/user_photo.png" alt="Pro Plan">
+                            </div>
+                            <div class="plan-card__info">
+                                <p><span class="label">Trainer:</span> <span class="value">John Smith</span></p>
+                                <p><span class="label">Workout:</span> <span class="value">Muscle gain</span></p>
+                                <p><span class="label">Number of sessions:</span> <span class="value">20</span></p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="plan-card__divider"></div>
+
+                    <div class="plan-card__right">
+                        <p class="plan-card__price">Price: <span>42 $</span></p>
+                        <button class="btn btn--primary plan-card__btn" onclick="window.location.href='billing.html'">Buy membership</button>
+                    </div>
+                </article>
+
+                <article class="plan-card">
+                    <div class="plan-card__left">
+                        <h2 class="plan-card__name">Muscle gain Basic</h2>
+                        <div class="plan-card__details">
+                            <div class="plan-card__avatar">
+                                <img src="assets/img/dumbbell_photo.png" alt="Basic Plan">
+                            </div>
+                            <div class="plan-card__info">
+                                <p><span class="label">Workout:</span> <span class="value">Muscle gain</span></p>
+                                <p><span class="label">Number of sessions:</span> <span class="value">15</span></p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="plan-card__divider"></div>
+
+                    <div class="plan-card__right">
+                        <p class="plan-card__price">Price: <span>37 $</span></p>
+                        <button class="btn btn--primary plan-card__btn" onclick="window.location.href='billing.html'">Buy membership</button>
+                    </div>
+                </article>
+
+            </div>
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

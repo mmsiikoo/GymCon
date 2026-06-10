@@ -1,0 +1,241 @@
+<!-- Сторінка редагування профілю -->
+ <!-- Сторінка статусу заповненості спортзалу -->
+ <!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GymCon-Edit profile</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+    <link rel="stylesheet" href="global.css">
+    <link rel="icon" type="image/png" href="assets\icon\favicon_io\favicon-32x32.png">
+</head>
+<body class="page-edit-profile">
+
+    <div class="profile-layout">
+        
+        <aside class="sidebar">
+            <div class="sidebar__logo">
+                <img src="assets\img\dumbb1.png" alt="GymCon Logo" class="sidebar__logo-img" />
+                <span class="sidebar__logo-text">GYMCON</span>
+            </div>
+
+            <nav class="sidebar__nav">
+                <ul class="sidebar__menu">
+                    <li class="sidebar__item">
+                        <a href="index.html" class="sidebar__link">
+                            <img src="assets\icon\home.svg" alt="" class="sidebar__icon"> Home
+                        </a>
+                    </li>
+                    <li class="sidebar__item">
+                        <a href="my-schedule.html" class="sidebar__link">
+                            <img src="assets\icon\shed.svg" alt="" class="sidebar__icon"> My schedule
+                        </a>
+                    </li>
+                    <li class="sidebar__item">
+                        <a href="trainers.html" class="sidebar__link">
+                            <img src="assets\icon\users_trainers.svg" alt="" class="sidebar__icon"> Trainers
+                        </a>
+                    </li>
+                    <li class="sidebar__item">
+                        <a href="billing.html" class="sidebar__link">
+                            <img src="assets\icon\billing.svg" alt="" class="sidebar__icon"> Billing
+                        </a>
+                    </li>
+                    <li class="sidebar__item">
+                        <a href="setting.html" class="sidebar__link sidebar__link--active">
+                            <img src="assets\icon\setting.svg" alt="" class="sidebar__icon"> Setting
+                        </a>
+                    </li>
+                    <li class="sidebar__item sidebar__item--logout">
+                        <a href="logout.html" class="sidebar__link">
+                            <img src="assets\icon\logout.svg" alt="" class="sidebar__icon"> Logout
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </aside>
+
+        <main class="profile-main">
+            <div class="edit-profile-wrapper">
+                
+                <section class="photo-edit">
+                    <div class="photo-edit__avatar">
+                        <img src="assets\img\user_photo.png" alt="Profile avatar" />
+                    </div>
+                    <button type="button" class="photo-edit__btn">Edit photo</button>
+                </section>
+
+                <form class="edit-form" id="edit-profile-form">
+                    
+                    <div class="edit-form__row">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" value="Name">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" value="name@gmail.com">
+                        </div>
+                    </div>
+
+                    <div class="edit-form__row">
+                        <div class="form-group">
+                            <label for="dob">Date of Birth</label>
+                            <input type="text" id="dob" name="dob" placeholder="Select a date" readonly style="cursor: pointer;">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label>Workout reminder</label>
+                            <div class="custom-dropdown custom-dropdown--full" id="dropdown-reminder">
+                                <button type="button" class="custom-dropdown__toggle">
+                                    <span class="custom-dropdown__selected" style="color: #7d7d7d;">Select reminder time</span>
+                                    <img src="assets\icon\fluent_ios-arrow.svg" alt="" class="custom-dropdown__arrow">
+                                </button>
+                                <ul class="custom-dropdown__menu">
+                                    <li class="custom-dropdown__item">1 hour before</li>
+                                    <li class="custom-dropdown__item">2 hour before</li>
+                                    <li class="custom-dropdown__item">3 hour before</li>
+                                    <li class="custom-dropdown__item">4 hour before</li>
+                                    <li class="custom-dropdown__item">5 hour before</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="edit-form__row">
+                        <div class="form-group">
+                            <label for="city">City</label>
+                            <div class="input-with-icon">
+                                <input type="text" id="city" name="city" placeholder="Select a city">
+                                <svg class="input-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="edit-form__row">
+                        <div class="form-group">
+                            <label>Sex</label>
+                            <div class="custom-dropdown custom-dropdown--full" id="dropdown-sex">
+                                <button type="button" class="custom-dropdown__toggle">
+                                    <span class="custom-dropdown__selected" style="color: #7d7d7d;">Select gender</span>
+                                    <img src="assets\icon\fluent_ios-arrow.svg" alt="" class="custom-dropdown__arrow">
+                                </button>
+                                <ul class="custom-dropdown__menu">
+                                    <li class="custom-dropdown__item">Male</li>
+                                    <li class="custom-dropdown__item">Female</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label>Goal</label>
+                            <div class="custom-dropdown custom-dropdown--full" id="dropdown-goal-edit">
+                                <button type="button" class="custom-dropdown__toggle">
+                                    <span class="custom-dropdown__selected" style="color: #7d7d7d;">Select goal</span>
+                                    <img src="assets\icon\fluent_ios-arrow.svg" alt="" class="custom-dropdown__arrow">
+                                </button>
+                                <ul class="custom-dropdown__menu">
+                                    <li class="custom-dropdown__item">Lose Weight</li>
+                                    <li class="custom-dropdown__item">Build Muscle</li>
+                                    <li class="custom-dropdown__item">Improve Flexibility</li>
+                                    <li class="custom-dropdown__item">Boost Endurance</li>
+                                    <li class="custom-dropdown__item">Rehabilitation & Recovery</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="edit-form__actions">
+                        <button type="button" class="btn-cancel" onclick="window.history.back()">Cancel</button>
+                        <button type="submit" class="btn-save">Save</button>
+                    </div>
+                </form>
+            </div>
+        </main>
+    </div>
+
+    <div id="date-modal" class="modal-overlay hidden">
+        <div class="date-picker-modal">
+            <div class="date-picker__content">
+                <div class="date-picker__selector-frame"></div>
+                
+                <div class="date-picker__column" id="col-day">
+                    <div class="date-item selected">01</div>
+                    <div class="date-item">02</div>
+                    <div class="date-item">03</div>
+                    <div class="date-item">04</div>
+                    <div class="date-item">05</div>
+                    <div class="date-item">06</div>
+                    <div class="date-item">07</div>
+                    <div class="date-item">08</div>
+                    <div class="date-item">09</div>
+                    <div class="date-item">10</div>
+                    <div class="date-item">11</div>
+                    <div class="date-item">12</div>
+                    <div class="date-item">13</div>
+                    <div class="date-item">14</div>
+                    <div class="date-item">15</div>
+                    <div class="date-item">16</div>
+                    <div class="date-item">17</div>
+                    <div class="date-item">18</div>
+                    <div class="date-item">19</div>
+                    <div class="date-item">20</div>
+                    <div class="date-item">21</div>
+                    <div class="date-item">22</div>
+                    <div class="date-item">23</div>
+                    <div class="date-item">24</div>
+                    <div class="date-item">25</div>
+                    <div class="date-item">26</div>
+                    <div class="date-item">27</div>
+                    <div class="date-item">28</div>
+                    <div class="date-item">29</div>
+                    <div class="date-item">30</div>
+                    <div class="date-item">31</div>
+                </div>
+
+                <div class="date-picker__column" id="col-month">
+                    <div class="date-item selected">01</div>
+                    <div class="date-item">02</div>
+                    <div class="date-item">03</div>
+                    <div class="date-item">04</div>
+                    <div class="date-item">05</div>
+                    <div class="date-item">06</div>
+                    <div class="date-item">07</div>
+                    <div class="date-item">08</div>
+                    <div class="date-item">09</div>
+                    <div class="date-item">10</div>
+                    <div class="date-item">11</div>
+                    <div class="date-item">12</div>
+                </div>
+
+                <div class="date-picker__column" id="col-year">
+                    <div class="date-item">1999</div>
+                    <div class="date-item selected">2000</div>
+                    <div class="date-item">2001</div>
+                    <div class="date-item">2002</div>
+                    <div class="date-item">2003</div>
+                    <div class="date-item">2004</div>
+                    <div class="date-item">2005</div>
+                    <div class="date-item">2006</div>
+                    <div class="date-item">2007</div>
+                    <div class="date-item">2008</div>
+                    <div class="date-item">2009</div>
+                    <div class="date-item">2010</div>
+                </div>
+            </div>
+            
+            <div class="date-picker__actions">
+                <button type="button" class="date-btn" id="btn-date-cancel">Cancel</button>
+                <button type="button" class="date-btn" id="btn-date-ok">Ok</button>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+
+</body>
+</html>

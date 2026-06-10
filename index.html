@@ -1,3 +1,4 @@
+<!-- Головна сторінка -->
 <!DOCTYPE html>
 <html lang="uk">
 <head>
@@ -9,61 +10,53 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   
-    <link rel="stylesheet" href="style.css">
-    <link rel="icon" type="image/png" href="C:\Users\Home\Desktop\GymCon\favicon_io\favicon-32x32.png">
+    <link rel="stylesheet" href="global.css">
+    <link rel="icon" type="image/png" href="assets\icon\favicon_io\favicon-32x32.png">
 </head>
-<body>
-    <div class="app-container">
+<body class="page-home">
 
-        <aside class="sidebar">
-            <div class="vertical-logo">
-                <h1>GYMCON</h1>
-                <img src="C:\Users\Home\Desktop\GymCon\favicon_io\12ph.png" alt="Gymcon Icon" class="logo-icon">
-            </div>
-        </aside>
+    <div class="bg-image"></div>
 
-        <main class="main-content">
-            
-            <header class="top-header">
-                <nav class="nav-menu">
-                    <a href="#" class="nav-link active">Home</a>
-                    <a href="#" class="nav-link">Status</a>
-                    <a href="#" class="nav-link">Membership</a>
-                    <a href="#" class="nav-link">Profile</a>
-                </nav>
-            </header>
-
-            <section class="hero-section">
-
-                <div class="hero-text">
-                    <h2 class="hero-title">Real-time gym status</h2>
-                    <p class="hero-subtitle">Check gym occupancy in real-time and instantly book your trainer</p>
-                    
-                    <a href="#" class="btn-primary">
-                        Get started 
-                        <span class="arrow">&rarr;</span>
-                    </a>
+    <div class="container">
+        <header class="header">
+           <aside>
+                <div class="header__logo">
+                 <img src="assets\img\dumbb1.png" alt="GymCon Logo" class="header__logo-img" />
+                 <span class="header__logo-text">GYMCON</span>
                 </div>
+            </aside>
 
-                <div class="hero-visual">
-                    <div class="glow-circle"></div>
-                    
-                    <div class="image-mask">
-                        <img src="C:\Users\Home\Desktop\GymCon\img\photo-indicator.png" class="gym-img">
-                    </div>
+            <nav class="header__nav nav">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="index.html" class="nav__link nav__link--active">Home</a></li>
+                    <li class="nav__item"><a href="status.html" class="nav__link">Status</a></li>
+                    <li class="nav__item"><a href="membership.html" class="nav__link">Membership</a></li>
+                    <li class="nav__item"><a href="profile.html" class="nav__link">Profile</a></li>
+                </ul>
+            </nav>
+        </header>
 
-                    <div class="live-status-widget">
-                        <span class="widget-title">LIVE STATUS</span>
-                        <div class="widget-data">
-                            <span class="percent">45%</span>
-                            <span class="busy">BUSY</span>
-                        </div>
-                    </div>
-                </div>
-
+        <main class="hero">
+            <section class="hero__content">
+                <h1 class="hero__title">Real-time gym status</h1>
+                <p class="hero__subtitle">Check gym occupancy in real-time and instantly book your trainer</p>
+                <button class="btn btn--primary" id="btn-get-started">
+                    Get started
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </button>
             </section>
+
+            <aside class="hero__status status-card">
+                <p class="status-card__label">LIVE STATUS</p>
+                <div class="status-card__data">
+                    <span class="status-card__percent">45%</span>
+                    <span class="status-card__text">BUSY</span>
+                </div>
+            </aside>
         </main>
-        
+
     </div>
 
     <script src="script.js"></script>
